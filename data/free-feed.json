@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-11-27T23:41:48.115Z",
+  "updatedAt": "2026-11-28T16:23:03.427Z",
   "items": [
+    {
+      "id": "free-globalvoices-8979a574345bd194",
+      "sourceId": "globalvoices",
+      "sourceName": "Global Voices",
+      "author": "Dialogue Earth",
+      "title": "Indonesia’s Mama Aleta: Don’t wait for permission to protect Mother Nature",
+      "summary": "Two decades after Mollo women resisted marble mining in Indonesia, the climate crisis brings new urgency to their struggle for nature, Indigenous rights and collective action.",
+      "url": "https://globalvoices.org/2026/11/28/indonesias-mama-aleta-dont-wait-for-permission-to-protect-mother-nature/",
+      "category": "Dünya",
+      "language": "en",
+      "publishedAt": "2026-11-28T08:32:56.000Z",
+      "licenseName": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
     {
       "id": "free-globalvoices-2709d7584e209fa6",
       "sourceId": "globalvoices",
@@ -132,21 +147,6 @@
       "category": "Dünya",
       "language": "en",
       "publishedAt": "2026-11-21T06:12:59.000Z",
-      "licenseName": "CC BY 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
-      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-globalvoices-263194541dc2a29e",
-      "sourceId": "globalvoices",
-      "sourceName": "Global Voices",
-      "author": "Sydney Allen",
-      "title": "The ongoing efforts to get ecocide recognized at the International Criminal Court",
-      "summary": "For the nations that started this, the stakes are not abstract. They are asking the world to build infrastructure to prosecute and prevent harm that is already happening to them.",
-      "url": "https://globalvoices.org/2026/11/20/the-ongoing-efforts-to-get-ecocide-recognized-at-the-international-criminal-court/",
-      "category": "Dünya",
-      "language": "en",
-      "publishedAt": "2026-11-20T18:05:05.000Z",
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
