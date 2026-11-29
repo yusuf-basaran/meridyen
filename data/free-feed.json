@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-11-29T12:29:47.391Z",
+  "updatedAt": "2026-11-29T20:50:37.997Z",
   "items": [
+    {
+      "id": "free-nasa-2ebc18f56ead699c",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "author": "Gerelle Q. Dodson",
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday […]",
+      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "category": "Bilim",
+      "language": "en",
+      "publishedAt": "2026-11-29T20:17:39.000Z",
+      "licenseName": "NASA haber kullanım koşulları",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "termsURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
     {
       "id": "free-globalvoices-7c01bebb7b48a3fe",
       "sourceId": "globalvoices",
@@ -161,7 +176,7 @@
     {
       "sourceId": "nasa",
       "ok": true,
-      "items": 0
+      "items": 1
     }
   ]
 }
