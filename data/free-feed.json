@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-11-28T16:23:03.427Z",
+  "updatedAt": "2026-11-29T12:29:47.391Z",
   "items": [
+    {
+      "id": "free-globalvoices-7c01bebb7b48a3fe",
+      "sourceId": "globalvoices",
+      "sourceName": "Global Voices",
+      "author": "Laura",
+      "title": "Justice reforms advance in courts, but stall at the top in Senegal",
+      "summary": "Two and a half years after Bassirou Diomaye Faye took power in Senegal, judicial reforms have come to a standstill at the highest levels of government.",
+      "url": "https://globalvoices.org/2026/11/29/justice-reforms-advance-in-courts-but-stall-at-the-top-in-senegal/",
+      "category": "Dünya",
+      "language": "en",
+      "publishedAt": "2026-11-29T08:44:02.000Z",
+      "licenseName": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
     {
       "id": "free-globalvoices-8979a574345bd194",
       "sourceId": "globalvoices",
@@ -132,21 +147,6 @@
       "category": "Dünya",
       "language": "en",
       "publishedAt": "2026-11-21T18:02:14.000Z",
-      "licenseName": "CC BY 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
-      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-globalvoices-3d11fb1cb1a53fa6",
-      "sourceId": "globalvoices",
-      "sourceName": "Global Voices",
-      "author": "Sanjib Chaudhary",
-      "title": "Reclaiming Indigenous culinary histories in Nepal",
-      "summary": "Sanjib Chaudhary of Global Voices caught up with Binti Gurung, a food historian and founder of Natural Roots Foundation, to talk about her work on the food heritage of Nepal.",
-      "url": "https://globalvoices.org/2026/11/21/rereclaiming-indigenous-culinary-histories-in-nepal/",
-      "category": "Dünya",
-      "language": "en",
-      "publishedAt": "2026-11-21T06:12:59.000Z",
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
