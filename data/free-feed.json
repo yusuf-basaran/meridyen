@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-11-29T20:50:37.997Z",
+  "updatedAt": "2026-11-30T13:22:53.156Z",
   "items": [
+    {
+      "id": "free-globalvoices-d885499373e4ef84",
+      "sourceId": "globalvoices",
+      "sourceName": "Global Voices",
+      "author": "Rai M Azlan",
+      "title": "Netflix to debut first Pakistani original series amid a silent ban in India",
+      "summary": "Netflix’s first Urdu-language series faces an uncertain India release amid political pressure, boycott calls and a wider debate over the place of Pakistani artists and culture.",
+      "url": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india/",
+      "category": "Dünya",
+      "language": "en",
+      "publishedAt": "2026-11-30T07:46:06.000Z",
+      "licenseName": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
     {
       "id": "free-nasa-2ebc18f56ead699c",
       "sourceId": "nasa",
@@ -147,21 +162,6 @@
       "category": "Dünya",
       "language": "en",
       "publishedAt": "2026-11-22T06:10:07.000Z",
-      "licenseName": "CC BY 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
-      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-globalvoices-6d100a6de72de8d8",
-      "sourceId": "globalvoices",
-      "sourceName": "Global Voices",
-      "author": "Cynthia Ebot Takang",
-      "title": "Growing up displaced in Cameroon after ten years of conflict",
-      "summary": "In Buea, children displaced by Cameroon’s armed Anglophone conflict are balancing school with market trading to help their families survive, while years of displacement have interrupted their education, relationships, aspirations.",
-      "url": "https://globalvoices.org/2026/11/21/growing-up-displaced-in-cameroon-after-ten-years-of-conflict/",
-      "category": "Dünya",
-      "language": "en",
-      "publishedAt": "2026-11-21T18:02:14.000Z",
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
