@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-11-30T13:22:53.156Z",
+  "updatedAt": "2026-12-01T04:10:02.283Z",
   "items": [
+    {
+      "id": "free-globalvoices-8300262a1cd023e9",
+      "sourceId": "globalvoices",
+      "sourceName": "Global Voices",
+      "author": "Civic Media Observatory",
+      "title": "Venezuela’s transition journey: A narrative on the crucial role of the judiciary",
+      "summary": "In this month's Undertones, we explore the nuances of a narrative that demands an independent and impartial judiciary as fundamental to Venezuela’s successful democratic transition.",
+      "url": "https://globalvoices.org/2026/11/30/venezuelas-transition-journey-a-narrative-on-the-crucial-role-of-the-judiciary/",
+      "category": "Dünya",
+      "language": "en",
+      "publishedAt": "2026-11-30T18:57:15.000Z",
+      "licenseName": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
     {
       "id": "free-globalvoices-d885499373e4ef84",
       "sourceId": "globalvoices",
@@ -147,21 +162,6 @@
       "category": "Dünya",
       "language": "en",
       "publishedAt": "2026-11-23T06:45:21.000Z",
-      "licenseName": "CC BY 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
-      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-globalvoices-8a79b70e79b0c61f",
-      "sourceId": "globalvoices",
-      "sourceName": "Global Voices",
-      "author": "Susmita Aryal",
-      "title": "Breaking the silence: Pratishta’s journey from childhood abuse to advocacy",
-      "summary": "Across South Asia, including Nepal, survivors of rape and child sexual abuse face not only violence but also victim-blaming social norms that perpetuate stigma, silence and impunity.",
-      "url": "https://globalvoices.org/2026/11/22/breaking-the-silence-pratishtas-journey-from-childhood-abuse-to-advocacy/",
-      "category": "Dünya",
-      "language": "en",
-      "publishedAt": "2026-11-22T06:10:07.000Z",
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
