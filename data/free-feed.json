@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-01T23:02:57.299Z",
+  "updatedAt": "2026-12-02T18:09:02.908Z",
   "items": [
+    {
+      "id": "free-globalvoices-8262167c17ec1cc6",
+      "sourceId": "globalvoices",
+      "sourceName": "Global Voices",
+      "author": "Connectas",
+      "title": "Is Latin America ready to grow old?",
+      "summary": "In Latin America, the population is aging faster than its safety nets and institutions can adapt.",
+      "url": "https://globalvoices.org/2026/12/02/is-latin-america-ready-to-grow-old/",
+      "category": "Dünya",
+      "language": "en",
+      "publishedAt": "2026-12-02T16:30:05.000Z",
+      "licenseName": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
     {
       "id": "free-globalvoices-2e7e6073134ed9c7",
       "sourceId": "globalvoices",
@@ -60,21 +75,6 @@
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-nasa-2ebc18f56ead699c",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "author": "Gerelle Q. Dodson",
-      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-      "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday […]",
-      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
-      "category": "Bilim",
-      "language": "en",
-      "publishedAt": "2026-11-29T20:17:39.000Z",
-      "licenseName": "NASA haber kullanım koşulları",
-      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "termsURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
     },
     {
       "id": "free-globalvoices-7c01bebb7b48a3fe",
@@ -150,21 +150,6 @@
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-globalvoices-c4e6055ff8aabf39",
-      "sourceId": "globalvoices",
-      "sourceName": "Global Voices",
-      "author": "Guest Contributor",
-      "title": "Jailed for being poor, forgotten by slow courts in Nigeria, saved by strangers online",
-      "summary": "The Nigerian Correctional Service said that most people in its custody were still waiting for trial. They have not been found guilty of any crime.",
-      "url": "https://globalvoices.org/2026/11/25/jailed-for-being-poor-forgotten-by-slow-courts-in-nigeria-saved-by-strangers-online/",
-      "category": "Dünya",
-      "language": "en",
-      "publishedAt": "2026-11-25T08:33:17.000Z",
-      "licenseName": "CC BY 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
-      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
     }
   ],
   "sources": [
@@ -176,7 +161,7 @@
     {
       "sourceId": "nasa",
       "ok": true,
-      "items": 1
+      "items": 0
     }
   ]
 }
