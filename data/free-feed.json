@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-04T10:13:43.022Z",
+  "updatedAt": "2026-12-04T19:24:57.840Z",
   "items": [
+    {
+      "id": "free-nasa-eee241915d7ac03e",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "author": "Lauren E. Low",
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
+      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "category": "Bilim",
+      "language": "en",
+      "publishedAt": "2026-12-04T15:22:27.000Z",
+      "licenseName": "NASA haber kullanım koşulları",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "termsURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "id": "free-globalvoices-cf819c85012c7952",
+      "sourceId": "globalvoices",
+      "sourceName": "Global Voices",
+      "author": "Masudul Zarif",
+      "title": "How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh",
+      "summary": "AI-generated deepfakes are being used to impersonate doctors and public figures in fake medicine advertisements. Despite arrests, weak platform enforcement and limited digital literacy leave consumers vulnerable.",
+      "url": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh/",
+      "category": "Dünya",
+      "language": "en",
+      "publishedAt": "2026-12-04T08:06:13.000Z",
+      "licenseName": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
     {
       "id": "free-nasa-0a123112d543b26d",
       "sourceId": "nasa",
@@ -150,33 +180,18 @@
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-globalvoices-8979a574345bd194",
-      "sourceId": "globalvoices",
-      "sourceName": "Global Voices",
-      "author": "Dialogue Earth",
-      "title": "Indonesia’s Mama Aleta: Don’t wait for permission to protect Mother Nature",
-      "summary": "Two decades after Mollo women resisted marble mining in Indonesia, the climate crisis brings new urgency to their struggle for nature, Indigenous rights and collective action.",
-      "url": "https://globalvoices.org/2026/11/28/indonesias-mama-aleta-dont-wait-for-permission-to-protect-mother-nature/",
-      "category": "Dünya",
-      "language": "en",
-      "publishedAt": "2026-11-28T08:32:56.000Z",
-      "licenseName": "CC BY 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
-      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
     }
   ],
   "sources": [
     {
       "sourceId": "globalvoices",
-      "ok": false,
+      "ok": true,
       "items": 10
     },
     {
       "sourceId": "nasa",
       "ok": true,
-      "items": 1
+      "items": 2
     }
   ]
 }
