@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-03T19:56:36.003Z",
+  "updatedAt": "2026-12-04T10:13:43.022Z",
   "items": [
+    {
+      "id": "free-nasa-0a123112d543b26d",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "author": "Jennifer M. Dooren",
+      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+      "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]",
+      "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+      "category": "Bilim",
+      "language": "en",
+      "publishedAt": "2026-12-03T21:14:28.000Z",
+      "licenseName": "NASA haber kullanım koşulları",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "termsURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
     {
       "id": "free-globalvoices-d53d0c87821ba9e2",
       "sourceId": "globalvoices",
@@ -155,13 +170,13 @@
   "sources": [
     {
       "sourceId": "globalvoices",
-      "ok": true,
+      "ok": false,
       "items": 10
     },
     {
       "sourceId": "nasa",
       "ok": true,
-      "items": 0
+      "items": 1
     }
   ]
 }
