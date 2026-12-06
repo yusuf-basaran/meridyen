@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-05T10:32:54.226Z",
+  "updatedAt": "2026-12-06T08:45:28.792Z",
   "items": [
+    {
+      "id": "free-globalvoices-842a16a096ac220e",
+      "sourceId": "globalvoices",
+      "sourceName": "Global Voices",
+      "author": "Maksuda Akter",
+      "title": "How Bangladesh’s women fishers are left unprotected by the state",
+      "summary": "Despite women's vital roles in fishing, only 2.5 percent of Bangladesh's 1.7 million registered fishers are women. Without these crucial ID cards they miss out on government benefits and support.",
+      "url": "https://globalvoices.org/2026/12/06/how-bangladeshs-women-fishers-are-left-unprotected-by-the-state/",
+      "category": "Dünya",
+      "language": "en",
+      "publishedAt": "2026-12-06T08:42:41.000Z",
+      "licenseName": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
     {
       "id": "free-globalvoices-d1c9e0177eb1dbc6",
       "sourceId": "globalvoices",
@@ -162,21 +177,6 @@
       "category": "Dünya",
       "language": "en",
       "publishedAt": "2026-12-01T05:30:51.000Z",
-      "licenseName": "CC BY 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
-      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-globalvoices-8300262a1cd023e9",
-      "sourceId": "globalvoices",
-      "sourceName": "Global Voices",
-      "author": "Civic Media Observatory",
-      "title": "Venezuela’s transition journey: A narrative on the crucial role of the judiciary",
-      "summary": "In this month's Undertones, we explore the nuances of a narrative that demands an independent and impartial judiciary as fundamental to Venezuela’s successful democratic transition.",
-      "url": "https://globalvoices.org/2026/11/30/venezuelas-transition-journey-a-narrative-on-the-crucial-role-of-the-judiciary/",
-      "category": "Dünya",
-      "language": "en",
-      "publishedAt": "2026-11-30T18:57:15.000Z",
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
