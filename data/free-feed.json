@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-06T08:45:28.792Z",
+  "updatedAt": "2026-12-07T00:06:22.386Z",
   "items": [
+    {
+      "id": "free-globalvoices-cc15a2de280171ca",
+      "sourceId": "globalvoices",
+      "sourceName": "Global Voices",
+      "author": "Franca Umasoye Igwe",
+      "title": "Q&A: Meet Jemima Antwi , Twi Language Activist",
+      "summary": "Jemima Antwi, a Ghanaian Asante woman and advocate for African languages and cultural heritage, shares her journey promoting Twi through digital platforms.",
+      "url": "https://globalvoices.org/2026/12/06/qa-meet-jemima-antwi-twi-language-activist/",
+      "category": "Dünya",
+      "language": "en",
+      "publishedAt": "2026-12-06T18:16:36.000Z",
+      "licenseName": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
     {
       "id": "free-globalvoices-842a16a096ac220e",
       "sourceId": "globalvoices",
@@ -162,21 +177,6 @@
       "category": "Dünya",
       "language": "en",
       "publishedAt": "2026-12-01T13:25:43.000Z",
-      "licenseName": "CC BY 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
-      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-globalvoices-29665bbcb7d87653",
-      "sourceId": "globalvoices",
-      "sourceName": "Global Voices",
-      "author": "Guest Contributor",
-      "title": "A year after losing hospital coverage, Syrian refugees in Lebanon still struggle for care",
-      "summary": "UNHCR ended hospital coverage for Syrian refugees in Lebanon a year ago. Families now rely on debt and delay, and no durable solution is in sight",
-      "url": "https://globalvoices.org/2026/12/01/a-year-after-losing-hospital-coverage-syrian-refugees-in-lebanon-still-struggle-for-care/",
-      "category": "Dünya",
-      "language": "en",
-      "publishedAt": "2026-12-01T05:30:51.000Z",
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
