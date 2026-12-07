@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-07T07:56:51.926Z",
+  "updatedAt": "2026-12-07T21:45:11.473Z",
   "items": [
+    {
+      "id": "free-globalvoices-6cdb2e8fdadaecdb",
+      "sourceId": "globalvoices",
+      "sourceName": "Global Voices",
+      "author": "Jude Pierre Louis",
+      "title": "‘Memory splits to make the world of ancestors’: A look at Haiti’s Gede celebrations",
+      "summary": "On practically every date that a Catholic saint’s feast day is celebrated, Vodou practitioners also mark the occasion in some way, connecting each saint with a lwa in Vodou culture.",
+      "url": "https://globalvoices.org/2026/12/07/memory-splits-to-make-the-world-of-ancestors-a-look-at-haitis-gede-celebrations/",
+      "category": "Dünya",
+      "language": "en",
+      "publishedAt": "2026-12-07T20:11:51.000Z",
+      "licenseName": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
+    {
+      "id": "free-globalvoices-b7edb3d5bd1bb403",
+      "sourceId": "globalvoices",
+      "sourceName": "Global Voices",
+      "author": "Jean Sovon",
+      "title": "Capital flows while people are sidelined in China–Africa cooperation",
+      "summary": "On December 1, 2026, China announced the extension of its unilateral visa exemption policy through December 31, 2028, for 49 countries, including 35 European countries and not a single African nation included.",
+      "url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation/",
+      "category": "Dünya",
+      "language": "en",
+      "publishedAt": "2026-12-07T08:46:17.000Z",
+      "licenseName": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
     {
       "id": "free-globalvoices-cc15a2de280171ca",
       "sourceId": "globalvoices",
@@ -135,36 +165,6 @@
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-globalvoices-8262167c17ec1cc6",
-      "sourceId": "globalvoices",
-      "sourceName": "Global Voices",
-      "author": "Connectas",
-      "title": "Is Latin America ready to grow old?",
-      "summary": "In Latin America, the population is aging faster than its safety nets and institutions can adapt.",
-      "url": "https://globalvoices.org/2026/12/02/is-latin-america-ready-to-grow-old/",
-      "category": "Dünya",
-      "language": "en",
-      "publishedAt": "2026-12-02T16:30:05.000Z",
-      "licenseName": "CC BY 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
-      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-globalvoices-2e7e6073134ed9c7",
-      "sourceId": "globalvoices",
-      "sourceName": "Global Voices",
-      "author": "Emma Lewis",
-      "title": "COP 31 was a flop — so where do Small Island Developing States go from here?",
-      "summary": "“For CARICOM [Caribbean Community] countries, given their vulnerabilities, this can’t be the end of the process. But it was important to draw red lines.”",
-      "url": "https://globalvoices.org/2026/12/01/cop-31-was-a-flop-so-where-do-small-island-developing-states-go-from-here/",
-      "category": "Dünya",
-      "language": "en",
-      "publishedAt": "2026-12-01T13:25:43.000Z",
-      "licenseName": "CC BY 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
-      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
     }
   ],
   "sources": [
@@ -175,7 +175,7 @@
     },
     {
       "sourceId": "nasa",
-      "ok": true,
+      "ok": false,
       "items": 1
     }
   ]
