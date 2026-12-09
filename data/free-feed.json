@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-08T19:45:35.674Z",
+  "updatedAt": "2026-12-09T04:43:19.382Z",
   "items": [
+    {
+      "id": "free-nasa-3dc38548930ab9a4",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "author": "Gerelle Q. Dodson",
+      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day […]",
+      "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+      "category": "Bilim",
+      "language": "en",
+      "publishedAt": "2026-12-08T22:09:10.000Z",
+      "licenseName": "NASA haber kullanım koşulları",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "termsURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "id": "free-nasa-a6b23be878cebe56",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "author": "Jennifer M. Dooren",
+      "title": "NASA Selects First Vendors for Space Weather Constellation",
+      "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful […]",
+      "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+      "category": "Bilim",
+      "language": "en",
+      "publishedAt": "2026-12-08T21:00:31.000Z",
+      "licenseName": "NASA haber kullanım koşulları",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "termsURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
     {
       "id": "free-globalvoices-2a65c5623e45ce30",
       "sourceId": "globalvoices",
@@ -161,7 +191,7 @@
     {
       "sourceId": "nasa",
       "ok": true,
-      "items": 0
+      "items": 2
     }
   ]
 }
