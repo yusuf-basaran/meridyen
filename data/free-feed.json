@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-09T04:43:19.382Z",
+  "updatedAt": "2026-12-09T18:50:33.518Z",
   "items": [
+    {
+      "id": "free-nasa-bf4922262590fe4f",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "author": "Jessica Taveau",
+      "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+      "summary": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency’s fourth economic impact report also shows that, with an investment of less than one-half of 1% of the federal budget, […]",
+      "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
+      "category": "Bilim",
+      "language": "en",
+      "publishedAt": "2026-12-09T18:14:54.000Z",
+      "licenseName": "NASA haber kullanım koşulları",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "termsURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "id": "free-globalvoices-9927955642799566",
+      "sourceId": "globalvoices",
+      "sourceName": "Global Voices",
+      "author": "Balkan Diskurs",
+      "title": "Despite progress, recognition for survivors of wartime sexual violence in Bosnia remains uneven",
+      "summary": "In Bosnia and Herzegovina, the enduring need for full recognition of wartime sexual violence survivors remains, including legal rights for children born of wartime sexual violence and inclusive, permanent memorials.",
+      "url": "https://globalvoices.org/2026/12/09/despite-progress-recognition-for-survivors-of-wartime-sexual-violence-in-bosnia-remains-uneven/",
+      "category": "Dünya",
+      "language": "en",
+      "publishedAt": "2026-12-09T06:11:18.000Z",
+      "licenseName": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
     {
       "id": "free-nasa-3dc38548930ab9a4",
       "sourceId": "nasa",
@@ -12,21 +42,6 @@
       "category": "Bilim",
       "language": "en",
       "publishedAt": "2026-12-08T22:09:10.000Z",
-      "licenseName": "NASA haber kullanım koşulları",
-      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "termsURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
-    },
-    {
-      "id": "free-nasa-a6b23be878cebe56",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "author": "Jennifer M. Dooren",
-      "title": "NASA Selects First Vendors for Space Weather Constellation",
-      "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission operators better protect our society from its harmful […]",
-      "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
-      "category": "Bilim",
-      "language": "en",
-      "publishedAt": "2026-12-08T21:00:31.000Z",
       "licenseName": "NASA haber kullanım koşulları",
       "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
       "termsURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
@@ -162,21 +177,6 @@
       "category": "Dünya",
       "language": "en",
       "publishedAt": "2026-12-04T08:06:13.000Z",
-      "licenseName": "CC BY 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
-      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-globalvoices-d53d0c87821ba9e2",
-      "sourceId": "globalvoices",
-      "sourceName": "Global Voices",
-      "author": "Faktoje Center",
-      "title": "Albania’s recent protests sparked misleading claims cross borders and screens",
-      "summary": "As youth-led protests sparked street clashes in Albania, a parallel battle unfolded online. Recycled foreign footage, AI-generated images, and unverified claims attempted to distort the perceptions of the demonstrations.",
-      "url": "https://globalvoices.org/2026/12/03/albanias-recent-protests-sparked-misleading-claims-cross-borders-and-screens/",
-      "category": "Dünya",
-      "language": "en",
-      "publishedAt": "2026-12-03T17:00:23.000Z",
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
