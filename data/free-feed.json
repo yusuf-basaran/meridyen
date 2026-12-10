@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-09T18:50:33.518Z",
+  "updatedAt": "2026-12-10T08:13:14.786Z",
   "items": [
+    {
+      "id": "free-nasa-0f8bbf9f837822f2",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "author": "Jessica Taveau",
+      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+      "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award […]",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+      "category": "Bilim",
+      "language": "en",
+      "publishedAt": "2026-12-09T21:58:09.000Z",
+      "licenseName": "NASA haber kullanım koşulları",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "termsURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "id": "free-nasa-2e727026d62db4d4",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "author": "Lauren E. Low",
+      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+      "summary": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core […]",
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+      "category": "Bilim",
+      "language": "en",
+      "publishedAt": "2026-12-09T19:47:42.000Z",
+      "licenseName": "NASA haber kullanım koşulları",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "termsURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
     {
       "id": "free-nasa-bf4922262590fe4f",
       "sourceId": "nasa",
@@ -30,21 +60,6 @@
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-nasa-3dc38548930ab9a4",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "author": "Gerelle Q. Dodson",
-      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-      "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed the agreement during Italian Space Day […]",
-      "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
-      "category": "Bilim",
-      "language": "en",
-      "publishedAt": "2026-12-08T22:09:10.000Z",
-      "licenseName": "NASA haber kullanım koşulları",
-      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "termsURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
     },
     {
       "id": "free-globalvoices-2a65c5623e45ce30",
@@ -191,7 +206,7 @@
     {
       "sourceId": "nasa",
       "ok": true,
-      "items": 2
+      "items": 3
     }
   ]
 }
