@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2026-12-10T08:13:14.786Z",
+  "updatedAt": "2026-12-11T01:57:05.581Z",
   "items": [
+    {
+      "id": "free-globalvoices-06e9e09474f3130d",
+      "sourceId": "globalvoices",
+      "sourceName": "Global Voices",
+      "author": "Laura Vidal",
+      "title": "Digital rights communities and the concept of third spaces: A personal journey through global interactions",
+      "summary": "“I’m interested in the interactions between people who form bonds and create hybrid identities that find place in their already multiple identities.”",
+      "url": "https://globalvoices.org/2026/12/10/digital-rights-communities-and-the-concept-of-third-spaces-a-personal-journey-through-global-interactions/",
+      "category": "Dünya",
+      "language": "en",
+      "publishedAt": "2026-12-10T20:37:11.000Z",
+      "licenseName": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
+    {
+      "id": "free-globalvoices-ea0623a6d8134f8d",
+      "sourceId": "globalvoices",
+      "sourceName": "Global Voices",
+      "author": "El Surti",
+      "title": "How Ueno Bank’s collapse triggered the downfall of Paraguay’s Peña government",
+      "summary": "Millions of Paraguayans face financial ruin as Ueno Bank’s sudden collapse traps USD 358 million in retirement reserves, triggering mass protests and criminal investigations.",
+      "url": "https://globalvoices.org/2026/12/10/how-ueno-banks-collapse-triggered-the-downfall-of-paraguays-pena-government/",
+      "category": "Dünya",
+      "language": "en",
+      "publishedAt": "2026-12-10T16:30:46.000Z",
+      "licenseName": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
+    {
+      "id": "free-globalvoices-9e8a905f311ef4eb",
+      "sourceId": "globalvoices",
+      "sourceName": "Global Voices",
+      "author": "Laura",
+      "title": "CPHIA 2026: Budgets ultimately determine African health sovereignty",
+      "summary": "CPHIA 2026, held in Addis Ababa from November 23–27 2026, delivered a clear message: Health sovereignty cannot be declared; it must be budgeted.",
+      "url": "https://globalvoices.org/2026/12/10/cphia-2026-budgets-ultimately-determine-african-health-sovereignty/",
+      "category": "Dünya",
+      "language": "en",
+      "publishedAt": "2026-12-10T08:29:59.000Z",
+      "licenseName": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
     {
       "id": "free-nasa-0f8bbf9f837822f2",
       "sourceId": "nasa",
@@ -27,21 +72,6 @@
       "category": "Bilim",
       "language": "en",
       "publishedAt": "2026-12-09T19:47:42.000Z",
-      "licenseName": "NASA haber kullanım koşulları",
-      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "termsURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
-    },
-    {
-      "id": "free-nasa-bf4922262590fe4f",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "author": "Jessica Taveau",
-      "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
-      "summary": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency’s fourth economic impact report also shows that, with an investment of less than one-half of 1% of the federal budget, […]",
-      "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
-      "category": "Bilim",
-      "language": "en",
-      "publishedAt": "2026-12-09T18:14:54.000Z",
       "licenseName": "NASA haber kullanım koşulları",
       "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
       "termsURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
@@ -150,51 +180,6 @@
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-globalvoices-d1c9e0177eb1dbc6",
-      "sourceId": "globalvoices",
-      "sourceName": "Global Voices",
-      "author": "Istinomer",
-      "title": "Serbia has changed; now democracy must take root",
-      "summary": "“We need an independent judiciary, effective oversight bodies, genuinely free media, a parliament that holds the government accountable, and electoral institutions that guarantee fair competition.”",
-      "url": "https://globalvoices.org/2026/12/05/serbia-has-changed-now-democracy-must-take-root/",
-      "category": "Dünya",
-      "language": "en",
-      "publishedAt": "2026-12-05T08:16:47.000Z",
-      "licenseName": "CC BY 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
-      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-globalvoices-db845d337814ecd8",
-      "sourceId": "globalvoices",
-      "sourceName": "Global Voices",
-      "author": "Asiye Uyghur",
-      "title": "What China’s state media asks a football tournament to prove",
-      "summary": "The Atush Cup draws on the Uyghur region’s deep love of football. Its official coverage tells us whose stories Chinese authorities want the public to see.",
-      "url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove/",
-      "category": "Dünya",
-      "language": "en",
-      "publishedAt": "2026-12-05T08:03:46.000Z",
-      "licenseName": "CC BY 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
-      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-globalvoices-cf819c85012c7952",
-      "sourceId": "globalvoices",
-      "sourceName": "Global Voices",
-      "author": "Masudul Zarif",
-      "title": "How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh",
-      "summary": "AI-generated deepfakes are being used to impersonate doctors and public figures in fake medicine advertisements. Despite arrests, weak platform enforcement and limited digital literacy leave consumers vulnerable.",
-      "url": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh/",
-      "category": "Dünya",
-      "language": "en",
-      "publishedAt": "2026-12-04T08:06:13.000Z",
-      "licenseName": "CC BY 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
-      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
     }
   ],
   "sources": [
@@ -206,7 +191,7 @@
     {
       "sourceId": "nasa",
       "ok": true,
-      "items": 3
+      "items": 2
     }
   ]
 }
