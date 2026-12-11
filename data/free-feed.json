@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-11T01:57:05.581Z",
+  "updatedAt": "2026-12-11T17:59:42.073Z",
   "items": [
+    {
+      "id": "free-globalvoices-dffdb211e4ef45ac",
+      "sourceId": "globalvoices",
+      "sourceName": "Global Voices",
+      "author": "Yanne C.",
+      "title": "The O’Shen Wave and its implications for Taiwan’s 2026 local elections",
+      "summary": "”We can lose an election, but we must not lose Taiwan’s democracy.” Trading division for dialogue, Puma Shen’s campaign reaffirmed Taiwan’s democratic resilience.",
+      "url": "https://globalvoices.org/2026/12/11/the-oshen-wave-and-its-implications-for-taiwans-2026-local-elections/",
+      "category": "Dünya",
+      "language": "en",
+      "publishedAt": "2026-12-11T06:28:51.000Z",
+      "licenseName": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
     {
       "id": "free-globalvoices-06e9e09474f3130d",
       "sourceId": "globalvoices",
@@ -45,36 +60,6 @@
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-nasa-0f8bbf9f837822f2",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "author": "Jessica Taveau",
-      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-      "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award […]",
-      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
-      "category": "Bilim",
-      "language": "en",
-      "publishedAt": "2026-12-09T21:58:09.000Z",
-      "licenseName": "NASA haber kullanım koşulları",
-      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "termsURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
-    },
-    {
-      "id": "free-nasa-2e727026d62db4d4",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "author": "Lauren E. Low",
-      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
-      "summary": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core […]",
-      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
-      "category": "Bilim",
-      "language": "en",
-      "publishedAt": "2026-12-09T19:47:42.000Z",
-      "licenseName": "NASA haber kullanım koşulları",
-      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "termsURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
     },
     {
       "id": "free-globalvoices-9927955642799566",
@@ -165,21 +150,6 @@
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-globalvoices-842a16a096ac220e",
-      "sourceId": "globalvoices",
-      "sourceName": "Global Voices",
-      "author": "Maksuda Akter",
-      "title": "How Bangladesh’s women fishers are left unprotected by the state",
-      "summary": "Despite women's vital roles in fishing, only 2.5 percent of Bangladesh's 1.7 million registered fishers are women. Without these crucial ID cards they miss out on government benefits and support.",
-      "url": "https://globalvoices.org/2026/12/06/how-bangladeshs-women-fishers-are-left-unprotected-by-the-state/",
-      "category": "Dünya",
-      "language": "en",
-      "publishedAt": "2026-12-06T08:42:41.000Z",
-      "licenseName": "CC BY 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
-      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
     }
   ],
   "sources": [
@@ -191,7 +161,7 @@
     {
       "sourceId": "nasa",
       "ok": true,
-      "items": 2
+      "items": 0
     }
   ]
 }
