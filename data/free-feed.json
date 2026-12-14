@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-14T05:35:56.632Z",
+  "updatedAt": "2026-12-14T23:22:22.603Z",
   "items": [
+    {
+      "id": "free-nasa-f713cad26e4481b8",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "author": "Gerelle Q. Dodson",
+      "title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed […]",
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+      "category": "Bilim",
+      "language": "en",
+      "publishedAt": "2026-12-14T21:57:22.000Z",
+      "licenseName": "NASA haber kullanım koşulları",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "termsURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
+    {
+      "id": "free-globalvoices-6e7311bc7b2c275a",
+      "sourceId": "globalvoices",
+      "sourceName": "Global Voices",
+      "author": "Carlos E. Flores",
+      "title": "How corporate control of seeds threatens farmers’ autonomy in Bolivia",
+      "summary": "Highlighting the difficulties rural and Indigenous communities face in preserving their crops, researcher Georgina Catacora Vargas challenges the power of the seed industry and the promises of industrial agriculture.",
+      "url": "https://globalvoices.org/2026/12/14/how-corporate-control-of-seeds-threatens-farmers-autonomy-in-bolivia/",
+      "category": "Dünya",
+      "language": "en",
+      "publishedAt": "2026-12-14T06:00:48.000Z",
+      "licenseName": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
     {
       "id": "free-nasa-c10962271c1e4b95",
       "sourceId": "nasa",
@@ -150,33 +180,18 @@
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-globalvoices-8046eabcbef633f2",
-      "sourceId": "globalvoices",
-      "sourceName": "Global Voices",
-      "author": "Kevin Rennie",
-      "title": "Australia’s digital duty of care laws: ‘Censorship or safety?’",
-      "summary": "\"Let them squeal. The algorithm has been deciding what you are angry about for a decade. Now it has to pay for the damage. .\"",
-      "url": "https://globalvoices.org/2026/12/08/australias-digital-duty-of-care-laws-censorship-or-safety/",
-      "category": "Dünya",
-      "language": "en",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "licenseName": "CC BY 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
-      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
     }
   ],
   "sources": [
     {
       "sourceId": "globalvoices",
-      "ok": false,
+      "ok": true,
       "items": 10
     },
     {
       "sourceId": "nasa",
       "ok": true,
-      "items": 1
+      "items": 2
     }
   ]
 }
