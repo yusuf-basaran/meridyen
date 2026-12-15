@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-14T23:22:22.603Z",
+  "updatedAt": "2026-12-15T16:59:55.843Z",
   "items": [
+    {
+      "id": "free-globalvoices-8c1d75d44c45bbc8",
+      "sourceId": "globalvoices",
+      "sourceName": "Global Voices",
+      "author": "Mong Palatino",
+      "title": "How Filipino internet users pushed back against the Discord platform ban",
+      "summary": "\"This reactive approach must stop before it normalizes increasingly draconian restrictions on digital platforms.\"",
+      "url": "https://globalvoices.org/2026/12/15/how-filipino-internet-users-pushed-back-against-the-discord-platform-ban/",
+      "category": "Dünya",
+      "language": "en",
+      "publishedAt": "2026-12-15T08:27:37.000Z",
+      "licenseName": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
     {
       "id": "free-nasa-f713cad26e4481b8",
       "sourceId": "nasa",
@@ -162,21 +177,6 @@
       "category": "Dünya",
       "language": "en",
       "publishedAt": "2026-12-09T06:11:18.000Z",
-      "licenseName": "CC BY 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
-      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-globalvoices-2a65c5623e45ce30",
-      "sourceId": "globalvoices",
-      "sourceName": "Global Voices",
-      "author": "Khalid Ibrahim",
-      "title": "Bahrain’s Nabeel Rajab: Milestones in a remarkable human rights career and a transnational legacy",
-      "summary": "A colleague traces Nabeel Rajab's three decades of rights work, from founding organisations to prison, house arrest and exile, where he died",
-      "url": "https://globalvoices.org/2026/12/08/bahrains-nabeel-rajab-milestones-in-a-remarkable-human-rights-career-and-a-transnational-legacy/",
-      "category": "Dünya",
-      "language": "en",
-      "publishedAt": "2026-12-08T15:16:13.000Z",
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
