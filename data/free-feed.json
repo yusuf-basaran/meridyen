@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-17T00:53:00.957Z",
+  "updatedAt": "2026-12-17T07:07:51.687Z",
   "items": [
+    {
+      "id": "free-globalvoices-77fa5a685ef0897f",
+      "sourceId": "globalvoices",
+      "sourceName": "Global Voices",
+      "author": "Janine Mendes-Franco",
+      "title": "At the crossroads of climate and politics: The Caribbean in 2026",
+      "summary": "The Caribbean continues — like other small nations — to bear the brunt of both the climate crisis and wider political actions.",
+      "url": "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026/",
+      "category": "Dünya",
+      "language": "en",
+      "publishedAt": "2026-12-17T06:36:42.000Z",
+      "licenseName": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
     {
       "id": "free-globalvoices-1b4b30c51dda2cc7",
       "sourceId": "globalvoices",
@@ -132,21 +147,6 @@
       "category": "Dünya",
       "language": "en",
       "publishedAt": "2026-12-11T06:28:51.000Z",
-      "licenseName": "CC BY 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
-      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-globalvoices-06e9e09474f3130d",
-      "sourceId": "globalvoices",
-      "sourceName": "Global Voices",
-      "author": "Laura Vidal",
-      "title": "Digital rights communities and the concept of third spaces: A personal journey through global interactions",
-      "summary": "“I’m interested in the interactions between people who form bonds and create hybrid identities that find place in their already multiple identities.”",
-      "url": "https://globalvoices.org/2026/12/10/digital-rights-communities-and-the-concept-of-third-spaces-a-personal-journey-through-global-interactions/",
-      "category": "Dünya",
-      "language": "en",
-      "publishedAt": "2026-12-10T20:37:11.000Z",
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
