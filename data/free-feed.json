@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-16T18:52:21.934Z",
+  "updatedAt": "2026-12-17T00:53:00.957Z",
   "items": [
+    {
+      "id": "free-globalvoices-1b4b30c51dda2cc7",
+      "sourceId": "globalvoices",
+      "sourceName": "Global Voices",
+      "author": "Hong Kong Free Press",
+      "title": "Hong Kong press freedom index hits record low among public, journalist group finds",
+      "summary": "Journalists also reported higher degrees of self-censorship and difficulty in obtaining information.",
+      "url": "https://globalvoices.org/2026/12/16/hong-kong-press-freedom-index-hits-record-low-among-public-journalist-group-finds/",
+      "category": "Dünya",
+      "language": "en",
+      "publishedAt": "2026-12-16T20:11:50.000Z",
+      "licenseName": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
     {
       "id": "free-globalvoices-60ea46c15d559087",
       "sourceId": "globalvoices",
@@ -30,21 +45,6 @@
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-nasa-78fd77c2905aa798",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "author": "Lauren E. Low",
-      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-      "summary": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. […]",
-      "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
-      "category": "Bilim",
-      "language": "en",
-      "publishedAt": "2026-12-15T18:21:41.000Z",
-      "licenseName": "NASA haber kullanım koşulları",
-      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "termsURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
     },
     {
       "id": "free-globalvoices-8c1d75d44c45bbc8",
@@ -150,21 +150,6 @@
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-globalvoices-ea0623a6d8134f8d",
-      "sourceId": "globalvoices",
-      "sourceName": "Global Voices",
-      "author": "El Surti",
-      "title": "How Ueno Bank’s collapse triggered the downfall of Paraguay’s Peña government",
-      "summary": "Millions of Paraguayans face financial ruin as Ueno Bank’s sudden collapse traps USD 358 million in retirement reserves, triggering mass protests and criminal investigations.",
-      "url": "https://globalvoices.org/2026/12/10/how-ueno-banks-collapse-triggered-the-downfall-of-paraguays-pena-government/",
-      "category": "Dünya",
-      "language": "en",
-      "publishedAt": "2026-12-10T16:30:46.000Z",
-      "licenseName": "CC BY 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
-      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
     }
   ],
   "sources": [
@@ -176,7 +161,7 @@
     {
       "sourceId": "nasa",
       "ok": true,
-      "items": 1
+      "items": 0
     }
   ]
 }
