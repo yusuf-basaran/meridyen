@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-17T07:07:51.687Z",
+  "updatedAt": "2026-12-17T19:17:31.943Z",
   "items": [
+    {
+      "id": "free-globalvoices-15d4dfa0cfca7b9d",
+      "sourceId": "globalvoices",
+      "sourceName": "Global Voices",
+      "author": "Malka Older",
+      "title": "The critical work of maintaining our justice systems",
+      "summary": "To work toward a just world, we need to recognize justice as a critical element in our societies. We hope this spotlight helps that to happen.",
+      "url": "https://globalvoices.org/2026/12/17/the-critical-work-of-maintaining-our-justice-systems/",
+      "category": "Dünya",
+      "language": "en",
+      "publishedAt": "2026-12-17T18:40:00.000Z",
+      "licenseName": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
     {
       "id": "free-globalvoices-77fa5a685ef0897f",
       "sourceId": "globalvoices",
@@ -132,21 +147,6 @@
       "category": "Dünya",
       "language": "en",
       "publishedAt": "2026-12-11T18:29:32.000Z",
-      "licenseName": "CC BY 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
-      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-globalvoices-dffdb211e4ef45ac",
-      "sourceId": "globalvoices",
-      "sourceName": "Global Voices",
-      "author": "Yanne C.",
-      "title": "The O’Shen Wave and its implications for Taiwan’s 2026 local elections",
-      "summary": "”We can lose an election, but we must not lose Taiwan’s democracy.” Trading division for dialogue, Puma Shen’s campaign reaffirmed Taiwan’s democratic resilience.",
-      "url": "https://globalvoices.org/2026/12/11/the-oshen-wave-and-its-implications-for-taiwans-2026-local-elections/",
-      "category": "Dünya",
-      "language": "en",
-      "publishedAt": "2026-12-11T06:28:51.000Z",
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
