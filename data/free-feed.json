@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-18T02:07:40.513Z",
+  "updatedAt": "2026-12-18T08:42:52.367Z",
   "items": [
+    {
+      "id": "free-globalvoices-9b04cdc2bac06fc4",
+      "sourceId": "globalvoices",
+      "sourceName": "Global Voices",
+      "author": "Gabriela Mesones Rojo",
+      "title": "Digital repression in Latin America: ‘You don’t need to arrest everyone to make a whole community afraid to speak’",
+      "summary": "How do authoritarian governments manufacture online support and silence dissent? Mariví Marín explores digital propaganda, cross-border coordination and the fight to protect online communities in Latin America.",
+      "url": "https://globalvoices.org/2026/12/18/digital-repression-in-latin-america-you-dont-need-to-arrest-everyone-to-make-a-whole-community-afraid-to-speak/",
+      "category": "Dünya",
+      "language": "en",
+      "publishedAt": "2026-12-18T06:00:54.000Z",
+      "licenseName": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
     {
       "id": "free-nasa-eda05bd59225acbd",
       "sourceId": "nasa",
@@ -147,21 +162,6 @@
       "category": "Dünya",
       "language": "en",
       "publishedAt": "2026-12-12T01:37:10.000Z",
-      "licenseName": "CC BY 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
-      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-globalvoices-b1ccdbee0bd01316",
-      "sourceId": "globalvoices",
-      "sourceName": "Global Voices",
-      "author": "GV Contributor",
-      "title": "Conservation and justice in an Indian jungle: The pipes outside Bahubali’s forest",
-      "summary": "Sometimes doing something, for the environment or for anything else, isn’t as hard as we think. And we aren’t as small as we think either.",
-      "url": "https://globalvoices.org/2026/12/11/conservation-and-justice-in-an-indian-jungle-the-pipes-outside-bahubalis-forest/",
-      "category": "Dünya",
-      "language": "en",
-      "publishedAt": "2026-12-11T18:29:32.000Z",
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
