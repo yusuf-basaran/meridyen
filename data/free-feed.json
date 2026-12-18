@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-17T19:17:31.943Z",
+  "updatedAt": "2026-12-18T02:07:40.513Z",
   "items": [
+    {
+      "id": "free-nasa-eda05bd59225acbd",
+      "sourceId": "nasa",
+      "sourceName": "NASA",
+      "author": "Jennifer M. Dooren",
+      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+      "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, […]",
+      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+      "category": "Bilim",
+      "language": "en",
+      "publishedAt": "2026-12-17T23:11:51.000Z",
+      "licenseName": "NASA haber kullanım koşulları",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "termsURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    },
     {
       "id": "free-globalvoices-15d4dfa0cfca7b9d",
       "sourceId": "globalvoices",
@@ -161,7 +176,7 @@
     {
       "sourceId": "nasa",
       "ok": true,
-      "items": 0
+      "items": 1
     }
   ]
 }
