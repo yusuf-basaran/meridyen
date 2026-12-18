@@ -1,6 +1,21 @@
 {
-  "updatedAt": "2026-12-18T15:42:43.338Z",
+  "updatedAt": "2026-12-18T20:27:54.747Z",
   "items": [
+    {
+      "id": "free-globalvoices-9b3a954138cc352a",
+      "sourceId": "globalvoices",
+      "sourceName": "Global Voices",
+      "author": "Civic Media Observatory",
+      "title": "Resisting data centers: A shared narrative among community organizers",
+      "summary": "In this month's Undertones, we delve into a narrative shared by organizers who are activating local communities to defend their interests amid the data-center boom.",
+      "url": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers/",
+      "category": "Dünya",
+      "language": "en",
+      "publishedAt": "2026-12-18T18:37:30.000Z",
+      "licenseName": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
+    },
     {
       "id": "free-globalvoices-9b04cdc2bac06fc4",
       "sourceId": "globalvoices",
@@ -15,21 +30,6 @@
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-nasa-eda05bd59225acbd",
-      "sourceId": "nasa",
-      "sourceName": "NASA",
-      "author": "Jennifer M. Dooren",
-      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-      "summary": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, […]",
-      "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
-      "category": "Bilim",
-      "language": "en",
-      "publishedAt": "2026-12-17T23:11:51.000Z",
-      "licenseName": "NASA haber kullanım koşulları",
-      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "termsURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
     },
     {
       "id": "free-globalvoices-15d4dfa0cfca7b9d",
@@ -150,21 +150,6 @@
       "licenseName": "CC BY 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
       "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
-    },
-    {
-      "id": "free-globalvoices-7e8c0d1ca7eb6cb8",
-      "sourceId": "globalvoices",
-      "sourceName": "Global Voices",
-      "author": "Franca Umasoye Igwe",
-      "title": "Q&A: Meet Kambai Akau, Tyap Language Activist",
-      "summary": "Kambai A̱ka̱u is a minoritized language activist dedicated to the preservation, promotion, and intergenerational transmission of Tyap and other Nenzit (Platoid) languages in Nigeria’s Middle Belt.",
-      "url": "https://globalvoices.org/2026/12/12/qa-meet-kambai-akau-tyap-language-activist/",
-      "category": "Dünya",
-      "language": "en",
-      "publishedAt": "2026-12-12T01:37:10.000Z",
-      "licenseName": "CC BY 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
-      "termsURL": "https://globalvoices.org/about/global-voices-attribution-policy/"
     }
   ],
   "sources": [
@@ -175,8 +160,8 @@
     },
     {
       "sourceId": "nasa",
-      "ok": false,
-      "items": 1
+      "ok": true,
+      "items": 0
     }
   ]
 }
