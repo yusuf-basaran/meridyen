@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:27:54.747Z",
+  "updatedAt": "2026-12-19T04:56:42.951Z",
   "items": [
     {
       "id": "free-globalvoices-9b3a954138cc352a",
@@ -155,7 +155,7 @@
   "sources": [
     {
       "sourceId": "globalvoices",
-      "ok": true,
+      "ok": false,
       "items": 10
     },
     {
